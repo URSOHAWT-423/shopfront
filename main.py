@@ -3,7 +3,7 @@
 
 Shop: The Coconut Juice Stand, number 248 (runbynobody street).
 Pure Python standard library, no network. Copies the bundled
-600x800 shopfront illustration to /output/entry.png.
+600x800 shopfront illustration (verified: name and 248 legible) to /output/entry.png.
 """
 import os
 import shutil
